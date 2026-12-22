@@ -16,6 +16,7 @@ jobs:
     name: Build adocs and publish to GitHub Pages
     uses: Informasjonsforvaltning/workflows/.github/workflows/specification-github-pages.yaml@main
     with:
+      ref: develop
       program_html: |
         asciidoctor -D docs -o index.html -a lang=nb docs/main.adoc
       program_pdf: |
